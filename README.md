@@ -44,7 +44,7 @@ The project involved the following electronic components and equipment:
 - Buzzer
 - 3.7V power supply
 - Connecting wires and laboratory equipment
-- 
+  
 ## Experimental Measurements
 
 The following electrical measurements are recorded in the project report:
