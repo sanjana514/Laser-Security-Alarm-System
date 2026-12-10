@@ -44,13 +44,7 @@ The project involved the following electronic components and equipment:
 - Buzzer
 - 3.7V power supply
 - Connecting wires and laboratory equipment
-
-## Circuit Diagram
-
-The circuit diagram and electrical measurements are documented in the original academic project report.
-
-The circuit illustrates the transistor-based arrangement and associated electronic components used in the project.
-
+- 
 ## Experimental Measurements
 
 The following electrical measurements are recorded in the project report:
@@ -67,21 +61,7 @@ These measurements were included as part of the project's circuit analysis.
 
 ## Implementation and Testing
 
-The project was physically assembled and tested in the university electronics laboratory.
-
-The implementation involved connecting the electronic components, establishing the laser and sensor arrangement, and observing the circuit's response under different light-interruption conditions.
-
-The physical testing helped demonstrate how electronic components interact to produce a basic security alarm mechanism.
-
-## Challenges and Limitations
-
-During laboratory implementation, a difference between the specified and available transistor components introduced a minor performance issue.
-
-- The originally specified transistor was **BC547**, whereas a **2N2222 transistor** was used during laboratory implementation.
-- When the laser beam reached the sensor, the buzzer did not completely stop producing sound. Instead, its sound frequency and intensity decreased.
-- When an object interrupted the laser beam, the buzzer returned to its previous sound level.
-
-This observation highlighted the importance of component selection and the effect of hardware variations on practical circuit performance.
+The project was physically assembled and tested in the university electronics laboratory. The implementation involved connecting the electronic components, establishing the laser and sensor arrangement, and observing the circuit's response under different light-interruption conditions. The physical testing helped demonstrate how electronic components interact to produce a basic security alarm mechanism.
 
 ## Learning Outcomes
 
@@ -112,8 +92,3 @@ Through this project, we gained practical experience in:
 The Laser Security Alarm System provided an opportunity to translate fundamental electronic circuit concepts into a practical hardware application. Through physical circuit assembly and laboratory testing, we explored light-based detection, transistor switching, and audible alarm generation.
 
 Although the implementation encountered a minor component-related limitation, the project offered valuable hands-on experience in electronic hardware construction, circuit analysis, and troubleshooting.
-
----
-
-**Academic Project | Electronic Circuits (CSE251)**  
-**East West University | Bangladesh**
