@@ -1,4 +1,4 @@
-# Laser Security Alarm 
+# Laser Security Alarm System
 
 A hardware-based laser security system designed to detect unauthorized access using a laser beam, light sensor, transistor-based switching circuit, LED, and buzzer. The system operates as a simple laser tripwire, triggering an audible alarm when the laser beam is interrupted.
 
